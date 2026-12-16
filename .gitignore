@@ -1,0 +1,15 @@
+# chave de assinatura — nunca versionar
+keystore/
+*.jks
+*.keystore
+
+# saídas de compilação
+build/
+*.apk
+*.idsig
+
+# ferramentas locais
+.gradle/
+local.properties
+.DS_Store
+.__MACOSX
