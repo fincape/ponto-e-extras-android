@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
 <meta name="theme-color" content="#F6F1E7">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <title>Ponto e Extras</title>
 <link rel="stylesheet" href="css/app.css">
 </head>
@@ -242,8 +242,8 @@
     <h3>Cópias de segurança</h3>
     <p><b>Automáticas:</b> uma vez por dia, os dados são copiados para
     <b>Downloads/Horas Extra/backups</b> (a última data aparece no fundo das
-    Definições). <b>Manual:</b> Definições → <i>Guardar cópia</i> /
-    <i>Restaurar cópia</i>. Sem cópia, os dados perdem-se se desinstalares a
+    Definições). <b>Manual:</b> Definições → <i>Exportar cópia</i> /
+    <i>Importar cópia</i>. Sem cópia, os dados perdem-se se desinstalares a
     app.</p>
 
     <h3>Novidades</h3>
@@ -552,7 +552,7 @@
       <p class="hint" id="drive-status"></p>
       <div class="field-actions">
         <button id="btn-drive-connect" class="btn-ghost" type="button">Ligar Google Drive</button>
-        <button id="btn-drive-sync" class="btn-ghost" type="button" hidden>Sincronizar agora</button>
+        <button id="btn-drive-sync" class="btn-ghost" type="button" hidden>Tentar novamente</button>
       </div>
       <p class="hint">A cópia fica numa pasta privada da app no teu Google Drive
       (a app não vê os outros ficheiros). Cada pessoa usa a sua conta.</p>
@@ -560,14 +560,14 @@
 
     <h3 class="settings-group">Cópias de segurança</h3>
     <div class="field-actions">
-      <button id="btn-backup" class="btn-ghost" type="button">Guardar cópia</button>
-      <button id="btn-restore" class="btn-ghost" type="button">Restaurar cópia</button>
+      <button id="btn-backup" class="btn-ghost" type="button">Exportar cópia</button>
+      <button id="btn-restore" class="btn-ghost" type="button">Importar cópia</button>
     </div>
 
     <div class="sheet-actions">
       <button id="settings-close" class="btn-secondary" type="button">Fechar</button>
-      <button id="settings-save" class="btn-primary" type="button">Guardar</button>
     </div>
+    <p class="hint">As alterações são guardadas automaticamente.</p>
     <p class="hint" id="backup-hint"></p>
     <p class="hint" id="about"></p>
   </div>

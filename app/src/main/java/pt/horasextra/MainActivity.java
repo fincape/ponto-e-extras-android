@@ -9,6 +9,7 @@ import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.content.res.Configuration;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
@@ -432,6 +433,17 @@ public class MainActivity extends Activity {
             });
         }
 
+        /**
+         * No WebView o prefers-color-scheme segue o tema da Activity (que aqui
+         * é sempre claro), não o modo claro/escuro do sistema. O JS usa isto
+         * para o tema "Automático".
+         */
+        @JavascriptInterface
+        public boolean systemDark() {
+            int mode = getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
+            return mode == Configuration.UI_MODE_NIGHT_YES;
+        }
+
         @JavascriptInterface
         public void copyText(final String text) {
             runOnUiThread(new Runnable() {
@@ -775,6 +787,14 @@ public class MainActivity extends Activity {
         Backups.maybeBackup(this, false);
         PunchWidgetProvider.atualizarTodos(this);
         callJs("window.__onResume && window.__onResume()");
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        // O uiMode está em configChanges: a Activity não é recriada. Avisa o JS
+        // para o tema Automático acompanhar a mudança do sistema.
+        callJs("window.__onSystemThemeChanged && window.__onSystemThemeChanged()");
     }
 
     @Override

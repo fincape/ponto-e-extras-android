@@ -3,10 +3,17 @@
 Registo das versões da app Android. Só as alterações de **funcionalidades**
 importantes; afinações de aspeto e correções internas ficam de fora.
 
-- **Versão atual:** 6.0.4 (versionCode 77)
+- **Versão atual:** 6.0.5 (versionCode 78)
 - **Formato do APK:** `PontoEExtras-<versão>.apk`
 
 ---
+
+## 6.0.5 — Definições mais simples e tema automático
+
+- **Definições:** os valores são guardados automaticamente; o botão **Guardar** foi removido.
+- **Cópias locais:** os botões passam a chamar-se **Exportar cópia** e **Importar cópia**.
+- **Google Drive:** **Tentar novamente** só aparece quando há erro ou envio pendente.
+- **Tema Automático:** passa a seguir o modo claro/escuro do telemóvel no Android.
 
 ## 6.0.4 — Ponto e Extras
 
