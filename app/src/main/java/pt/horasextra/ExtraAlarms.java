@@ -20,6 +20,7 @@ public final class ExtraAlarms {
 
     public static final String CANAL_EXTRAS = "extras";
     public static final String CANAL_PICAGEM = "picagem";
+    public static final String CANAL_ATUALIZACOES = "atualizacoes";
     public static final String PREFS = "extras_alarmes";
 
     public static final int ID_JANTAR = 90;
@@ -50,6 +51,11 @@ public final class ExtraAlarms {
                 CANAL_PICAGEM, "Picagem automática", NotificationManager.IMPORTANCE_LOW);
         picagem.setDescription("Entradas e saídas picadas pelo GPS e avisos enquanto a picagem automática está ligada");
         nm.createNotificationChannel(picagem);
+
+        NotificationChannel atualizacoes = new NotificationChannel(
+                CANAL_ATUALIZACOES, "Atualizações", NotificationManager.IMPORTANCE_DEFAULT);
+        atualizacoes.setDescription("Avisos quando existe uma versão mais recente da aplicação");
+        nm.createNotificationChannel(atualizacoes);
     }
 
     /** Agenda os avisos do dia e guarda a configuração para repor após reinício. */

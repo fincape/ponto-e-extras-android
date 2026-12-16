@@ -23,6 +23,7 @@ public class BootReceiver extends BroadcastReceiver {
         try {
             ExtraAlarms.ensureChannels(context);
             ExtraAlarms.restore(context);
+            UpdateChecker.ensureScheduled(context);
         } catch (Exception ignored) {
             // nunca rebentar no arranque
         }

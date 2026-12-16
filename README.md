@@ -22,6 +22,7 @@ automática no Google Drive.
 - Importação e preenchimento da folha Excel da empresa.
 - Cópias automáticas locais em `Downloads/Horas Extra/backups`.
 - Cópia automática no Google Drive (opcional, na conta do próprio utilizador).
+- Aviso no Android quando é publicada uma versão mais recente nas Releases.
 
 ## Google Drive
 
@@ -56,7 +57,7 @@ export ANDROID_SDK_ROOT="$HOME/android-sdk"
 export KEYSTORE_PASS='...'        # password da keystore (não versionar)
 # opcional: export KEY_PASS='...' # se for diferente
 # opcional: export KEYSTORE=/caminho/horas-extra.jks
-bash tools/build-apk-linux.sh -c 78 -n 6.0.5
+bash tools/build-apk-linux.sh -c 79 -n 6.0.6
 ```
 
 O script lê a keystore de `keystore/horas-extra.jks` (ignorada pelo git) ou de

@@ -3,10 +3,15 @@
 Registo das versões da app Android. Só as alterações de **funcionalidades**
 importantes; afinações de aspeto e correções internas ficam de fora.
 
-- **Versão atual:** 6.0.5 (versionCode 78)
+- **Versão atual:** 6.0.6 (versionCode 79)
 - **Formato do APK:** `PontoEExtras-<versão>.apk`
 
 ---
+
+## 6.0.6 — Aviso de nova versão
+
+- **Atualizações:** a app verifica as Releases do GitHub e mostra uma notificação com atalho para descarregar uma versão mais recente.
+- A verificação acontece ao abrir a app (no máximo a cada 6 horas) e diariamente em segundo plano.
 
 ## 6.0.5 — Definições mais simples e tema automático
 

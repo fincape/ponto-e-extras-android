@@ -740,6 +740,7 @@ public class MainActivity extends Activity {
             callJs("window.__onLocalizacaoPermissao && window.__onLocalizacaoPermissao(" + ok + ")");
         }
         if (code == 2001) {
+            UpdateChecker.check(this, false);
             callJs("window.__onNotificacoesPermissao && window.__onNotificacoesPermissao()");
         }
     }
@@ -786,6 +787,8 @@ public class MainActivity extends Activity {
         }
         Backups.maybeBackup(this, false);
         PunchWidgetProvider.atualizarTodos(this);
+        UpdateChecker.ensureScheduled(this);
+        UpdateChecker.check(this, true);
         callJs("window.__onResume && window.__onResume()");
     }
 
