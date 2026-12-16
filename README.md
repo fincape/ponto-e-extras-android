@@ -8,6 +8,7 @@ automática no Google Drive.
 - **Android:** 10 ou mais recente (minSdk 29)
 - **Download:** ver [Releases](../../releases/latest)
 - **Versão web (PWA):** https://fincape.github.io/ponto-e-extras/ · [código](https://github.com/fincape/ponto-e-extras)
+- **Página de instalação/partilha (PWA + APK):** https://fincape.github.io/ponto-e-extras/instalar.html
 
 ## Funcionalidades
 
