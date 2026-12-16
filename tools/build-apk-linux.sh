@@ -18,8 +18,8 @@ ANDROID_JAR="$SDK/platforms/android-34/android.jar"
 KEYSTORE="${KEYSTORE:-$ROOT/keystore/horas-extra.jks}"
 STOREPASS="${KEYSTORE_PASS:-}"
 KEYPASS="${KEY_PASS:-$STOREPASS}"
-VERSION_CODE=76
-VERSION_NAME="6.0.3"
+VERSION_CODE=77
+VERSION_NAME="6.0.4"
 
 while getopts "c:n:" opt; do
   case $opt in

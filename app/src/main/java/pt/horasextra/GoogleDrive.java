@@ -32,7 +32,7 @@ import java.util.UUID;
 final class GoogleDrive {
 
     private static final String PREFS = "extras_drive";
-    private static final String AUTH_PAGE = "https://fincape.github.io/ponto-e-extras/oauth.html";
+    private static final String AUTH_PAGE = "https://fincape.github.io/ponto-e-extras-oauth/";
     private static final String API_FILES = "https://www.googleapis.com/drive/v3/files";
     private static final String API_UPLOAD = "https://www.googleapis.com/upload/drive/v3/files";
     private static final String FILE_NAME = "ponto-e-extras-backup.json";
@@ -258,8 +258,11 @@ final class GoogleDrive {
     }
 
     private static JSONArray listFiles(String token) throws Exception {
-        String q = URLEncoder.encode("name='" + FILE_NAME + "' and trashed = false", "UTF-8");
-        String fields = URLEncoder.encode("files(id,name,modifiedTime)", "UTF-8");
+        // A pasta appDataFolder é privada desta app. Não dependemos de um nome
+        // fixo: listamos tudo e escolhemos a cópia mais recente, para que
+        // instalações antigas migrem automaticamente para o nome novo.
+        String q = URLEncoder.encode("trashed = false", "UTF-8");
+        String fields = URLEncoder.encode("files(id,name,modifiedTime,appProperties)", "UTF-8");
         String url = API_FILES + "?spaces=appDataFolder&q=" + q
                 + "&fields=" + fields + "&pageSize=100";
         String response = httpRequest("GET", url, token, null, null);

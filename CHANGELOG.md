@@ -3,10 +3,16 @@
 Registo das versões da app Android. Só as alterações de **funcionalidades**
 importantes; afinações de aspeto e correções internas ficam de fora.
 
-- **Versão atual:** 6.0.3 (versionCode 76)
+- **Versão atual:** 6.0.4 (versionCode 77)
 - **Formato do APK:** `PontoEExtras-<versão>.apk`
 
 ---
+
+## 6.0.4 — Ponto e Extras
+
+- **Novo nome:** Ponto e Extras (Android e repositórios).
+- **Google Drive:** o backup passa a usar um nome neutro; o ficheiro antigo é encontrado automaticamente na pasta privada e migrado na próxima cópia.
+- **Login Google:** nova página de autorização, sem referências ao nome antigo.
 
 ## 6.0.3 — Google Drive
 

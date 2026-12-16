@@ -30,9 +30,9 @@ recebe o consentimento e guarda o backup na pasta privada `appDataFolder` do
 Drive de quem está a usar a app. Os outros ficheiros do Drive não são visíveis
 para a aplicação.
 
-A página de login usada pelo APK está publicada no repositório da PWA:
-<https://fincape.github.io/ponto-e-extras/oauth.html>. O cliente OAuth é o
-mesmo do projeto Google Cloud da PWA.
+A página de login usada pelo APK está publicada em
+<https://fincape.github.io/ponto-e-extras-oauth/>. O cliente OAuth é o
+mesmo do projeto Google Cloud já existente.
 
 O token de acesso tem a duração habitual do Google. Quando expira, a app mostra
 **Reconectar Google Drive**; depois de reconectar, o envio automático retoma.
@@ -55,7 +55,7 @@ export ANDROID_SDK_ROOT="$HOME/android-sdk"
 export KEYSTORE_PASS='...'        # password da keystore (não versionar)
 # opcional: export KEY_PASS='...' # se for diferente
 # opcional: export KEYSTORE=/caminho/horas-extra.jks
-bash tools/build-apk-linux.sh -c 76 -n 6.0.3
+bash tools/build-apk-linux.sh -c 77 -n 6.0.4
 ```
 
 O script lê a keystore de `keystore/horas-extra.jks` (ignorada pelo git) ou de
