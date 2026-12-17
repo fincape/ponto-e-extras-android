@@ -57,7 +57,7 @@ export ANDROID_SDK_ROOT="$HOME/android-sdk"
 export KEYSTORE_PASS='...'        # password da keystore (não versionar)
 # opcional: export KEY_PASS='...' # se for diferente
 # opcional: export KEYSTORE=/caminho/horas-extra.jks
-bash tools/build-apk-linux.sh -c 79 -n 6.0.6
+bash tools/build-apk-linux.sh -c 80 -n 6.0.7
 ```
 
 O script lê a keystore de `keystore/horas-extra.jks` (ignorada pelo git) ou de

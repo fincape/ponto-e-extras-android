@@ -3,10 +3,15 @@
 Registo das versões da app Android. Só as alterações de **funcionalidades**
 importantes; afinações de aspeto e correções internas ficam de fora.
 
-- **Versão atual:** 6.0.6 (versionCode 79)
+- **Versão atual:** 6.0.7 (versionCode 80)
 - **Formato do APK:** `PontoEExtras-<versão>.apk`
 
 ---
+
+## 6.0.7 — Rótulo de folgas mais claro
+
+- A 2.ª quinzena passa a mostrar **“folgas não gozadas”** (não apenas “folgas”), para não parecer que são dias de descanso do período.
+- A lista mensal passa a distinguir **“folgas gozadas”**; os totais mantêm o mesmo cálculo.
 
 ## 6.0.6 — Aviso de nova versão
 
